@@ -46,6 +46,9 @@
   "bugs": {
     "url": "https://github.com/computesdk/computesdk/issues"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "@benchsdk/cli": "^0.9.5",
     "@benchsdk/runner": "^0.8.6",
