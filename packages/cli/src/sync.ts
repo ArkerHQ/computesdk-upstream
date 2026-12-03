@@ -107,7 +107,6 @@ async function download(c: ActionsClient, source: { id: string; remote: string }
   let invalid: unknown;
   await tar.list({ file, onReadEntry: (entry) => {
     try { validate(entry.path, entry); } catch (error) { invalid = error; }
-    entry.resume();
   } });
   if (invalid) throw invalid;
   const unpacked = path.join(target, 'unpacked');
