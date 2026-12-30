@@ -794,7 +794,7 @@ importers:
         version: 1.1.1
       tar:
         specifier: ^8.0.2
-        version: 8.1.0
+        version: 8.1.9
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -9440,8 +9440,8 @@ packages:
     resolution: {integrity: sha512-lkukzdoGngZHJZXxW4S/E4Fp9ghTDlyZXrQGRNoJ/LXvDKcXUTq2sg5yQe74po7Voea6n/IN09+wE/QvJMiifA==}
     engines: {node: '>=18'}
 
-  tar@8.1.0:
-    resolution: {integrity: sha512-0QsCa04wk0hddEWM4hSNMtgewhgvFTW+KzMKJzsSIGO2/snEWyaD9s72p9Is8SXHvbd6sxjInzzT39/yxOWTTw==}
+  tar@8.1.9:
+    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
 
   teex@1.0.1:
@@ -17830,7 +17830,7 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  tar@8.1.0: {}
+  tar@8.1.9: {}
 
   teex@1.0.1:
     dependencies:
